@@ -1,0 +1,17 @@
+# API Keys and Secrets
+config.py
+settings.py
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Mac files
+.DS_Store
